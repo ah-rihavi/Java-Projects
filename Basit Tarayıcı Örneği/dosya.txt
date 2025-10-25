@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Bu bir TİTLE </title>
+</head>
+<body>
+
+<h1> bu h1 bir başlık </h1>
+<h4> bu h4 bir başlık </h4>
+<p> bu bir paragraf </p>
+<button> Bu bir button</button>
+<a> Bu bir link </a>
+<label> Bu inline bir label</label>
+<span> Bu inline bir span</span>
+<input>
+</body>
+</html>
